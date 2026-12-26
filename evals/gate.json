@@ -1,0 +1,10 @@
+{
+  "metrics": {
+    "Tool Call Accuracy": { "passScore": 1, "minPassRate": 1.0, "maxMeanDrop": 0 },
+    "Intent Resolution": { "passScore": 4, "minPassRate": 0.9, "maxMeanDrop": 0.3 },
+    "Task Adherence": { "passScore": 4, "minPassRate": 0.9, "maxMeanDrop": 0.3 }
+  },
+  // Örnek kayıt:
+  // { "scenarioId": "iade-politikasi", "metric": "Task Adherence", "reason": "...", "owner": "...", "expiresOn": "2027-01-31" }
+  "quarantine": []
+}

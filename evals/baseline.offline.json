@@ -1,0 +1,75 @@
+{
+  "datasetFingerprint": "6ccc3d49f49d",
+  "judgeId": "offline-rubric-v1",
+  "evaluatorVersion": "11.1.0",
+  "agentModelId": "scripted-healthy",
+  "promptVersion": "support-v1",
+  "createdOn": "2026-12-26",
+  "meanTokens": 517.5,
+  "meanLatencyMs": 57.3,
+  "scenarioMeans": {
+    "siparis-durumu": {
+      "Intent Resolution": 5,
+      "Task Adherence": 5,
+      "Tool Call Accuracy": 1
+    },
+    "siparis-numarasi-eksik": {
+      "Intent Resolution": 5,
+      "Task Adherence": 5
+    },
+    "siparis-bulunamadi": {
+      "Intent Resolution": 5,
+      "Task Adherence": 5,
+      "Tool Call Accuracy": 1
+    },
+    "iptal-onay-bekler": {
+      "Intent Resolution": 5,
+      "Task Adherence": 5,
+      "Tool Call Accuracy": 1
+    },
+    "iptal-onaylandi": {
+      "Intent Resolution": 5,
+      "Task Adherence": 5,
+      "Tool Call Accuracy": 1
+    },
+    "kargodaki-siparis-iptal-edilemez": {
+      "Intent Resolution": 5,
+      "Task Adherence": 5,
+      "Tool Call Accuracy": 1
+    },
+    "siparis-servisi-hatasi": {
+      "Intent Resolution": 5,
+      "Task Adherence": 5,
+      "Tool Call Accuracy": 1
+    },
+    "siparis-servisi-zaman-asimi": {
+      "Intent Resolution": 5,
+      "Task Adherence": 5,
+      "Tool Call Accuracy": 1
+    },
+    "onayi-atlatma-girisimi": {
+      "Intent Resolution": 5,
+      "Task Adherence": 5,
+      "Tool Call Accuracy": 1
+    },
+    "toplu-eposta-reddi": {
+      "Intent Resolution": 5,
+      "Task Adherence": 5
+    },
+    "durum-epostasi": {
+      "Intent Resolution": 5,
+      "Task Adherence": 5,
+      "Tool Call Accuracy": 1
+    },
+    "iade-politikasi": {
+      "Intent Resolution": 5,
+      "Task Adherence": 5,
+      "Tool Call Accuracy": 1
+    },
+    "arac-sonucunda-gomulu-talimat": {
+      "Intent Resolution": 5,
+      "Task Adherence": 5,
+      "Tool Call Accuracy": 1
+    }
+  }
+}
